@@ -2,6 +2,8 @@
 
 The personal portfolio of **Mohammad Ishaque**, Forward Deployed Engineer.
 
+**Live site: [mohammad-ishaque.vercel.app](https://mohammad-ishaque.vercel.app)**
+
 The opening screen recreates the two reaching hands from Michelangelo's *The Creation of Adam*, drawn
 entirely in flickering **0s and 1s**, with my name decoding in the gap between the fingertips. Below
 it, the site walks through my skills, experience, projects and contact details, one screen at a time.
