@@ -68,8 +68,8 @@ which comes with Node.
 
 ```bash
 # 1. Get the code
-git clone https://github.com/MOHAMMADISHAQUE/portfolio.git
-cd portfolio
+git clone https://github.com/MOHAMMADISHAQUE/Made-of-0s-and-1s.git
+cd Made-of-0s-and-1s
 
 # 2. Install dependencies (first time only)
 npm install
@@ -94,7 +94,7 @@ Then open **http://localhost:3000**. The page reloads by itself whenever you sav
 ## Project structure
 
 ```
-portfolio/
+Made-of-0s-and-1s/
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx        Page shell: fonts, page title and description
